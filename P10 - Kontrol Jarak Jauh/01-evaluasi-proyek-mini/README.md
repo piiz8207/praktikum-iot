@@ -8,9 +8,12 @@ Proyek mini mata kuliah **Pemrograman Internet of Things (SIF1502) — Pertemuan
 
 ```text
 01-evaluasi-proyek-mini/
-├── iot_device.py           # Simulator perangkat IoT ESP32 berbasis Python (Paho-MQTT v2.x, Multi-threading)
+├── screenshots/
+│   └── dashboard_ui.png    # Dokumentasi tampilan Node-RED Dashboard dan log terminal
+├── demo_evaluasi10.mp4     # Video demonstrasi sistem kontrol jarak jauh (39 detik)
 ├── esp32_evaluasi10.ino    # Referensi firmware C++ Arduino IDE untuk perangkat keras ESP32 asli
 ├── flows_evaluasi10.json   # Konfigurasi flow & UI Node-RED Dashboard siap import
+├── iot_device.py           # Simulator perangkat IoT ESP32 berbasis Python (Paho-MQTT v2.x, Multi-threading)
 └── README.md               # Dokumentasi arsitektur, topik MQTT, panduan instalasi & pengujian
 ```
 
@@ -50,7 +53,7 @@ flowchart LR
     MOSQ -- "parseFloat()" --> CHART
 
     SW -- "Downlink: iot/2410020118/aktuator/relay" --> MOSQ
-    MOSQ -- "\"ON\" / \"OFF\"" --> REL
+    MOSQ -- "ON / OFF" --> REL
     REL -. "Feedback: iot/2410020118/status/relay" .-> MOSQ
     MOSQ -. "Status Real-Time" .-> TXT_R
 
@@ -150,8 +153,9 @@ mosquitto_pub -h localhost -p 1883 -t "iot/2410020118/aktuator/pwm" -m "192"
 
 ### Screenshot
 ![Screenshot Dashboard Node-RED](./screenshots/dashboard_ui.png)
-Tampilan grup Monitoring Sensor (Gauge & Grafik Tren Suhu) dan grup Kontrol Aktuator (Switch Relay, Slider PWM, beserta indikator Status Aktual).
+
+*Tampilan grup Monitoring Sensor (Gauge & Grafik Tren Suhu) dan grup Kontrol Aktuator (Switch Relay, Slider PWM, beserta indikator Status Aktual).*
 
 ### Video Demonstrasi
-[Tonton Video Demonstrasi (demo_evaluasi10.mp4)](./demo_evaluasi10.mp4)
 
+https://github.com/piiz8207/praktikum-iot/raw/main/P10%20-%20Kontrol%20Jarak%20Jauh/01-evaluasi-proyek-mini/demo_evaluasi10.mp4
