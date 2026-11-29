@@ -1,6 +1,6 @@
 # Tugas Praktek 10 - Dashboard Node-RED untuk Kontrol Relay dan Monitoring Suhu
 
-Proyek mini mata kuliah **Pemrograman Internet of Things (SIF1502) — Pertemuan 10** yang mengimplementasikan komunikasi **MQTT Bi-Directional** (Uplink Telemetry, Downlink Command, dan Closed-Loop Status Feedback) antara perangkat IoT berbasis ESP32 (disimulasikan dengan Python `paho-mqtt` v2.x serta referensi firmware C++ Arduino) dan antarmuka **Node-RED Dashboard**.
+Proyek mini mata kuliah **Pemrograman Internet of Things (SIF1502) - Pertemuan 10** yang mengimplementasikan komunikasi **MQTT Bi-Directional** (Uplink Telemetry, Downlink Command, dan Closed-Loop Status Feedback) antara perangkat IoT berbasis ESP32 (disimulasikan dengan Python `paho-mqtt` v2.x serta referensi firmware C++ Arduino) dan antarmuka **Node-RED Dashboard**.
 
 ---
 
