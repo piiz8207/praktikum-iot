@@ -157,3 +157,6 @@ mosquitto_pub -h localhost -p 1883 -t "iot/2410020118/aktuator/pwm" -m "192"
 *Tampilan grup Monitoring Sensor (Gauge & Grafik Tren Suhu) dan grup Kontrol Aktuator (Switch Relay, Slider PWM, beserta indikator Status Aktual).*
 
 ### Video Demonstrasi
+
+https://github.com/user-attachments/assets/df33e71a-448d-4150-b2a3-977c6228e2f1
+
