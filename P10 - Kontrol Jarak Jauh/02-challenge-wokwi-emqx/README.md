@@ -177,7 +177,9 @@ flowchart LR
 
 ### 3. Video Demonstrasi
 
-test video
+
+https://github.com/user-attachments/assets/6e66abe2-b0ee-47c3-95d5-c70cc25b5a2f
+
 
 ---
 
